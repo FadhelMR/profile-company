@@ -1,0 +1,107 @@
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+.custom-btn {
+  background-color: #0d6efd; /* biru solid (primary) */
+  color: #fff; /* teks putih */
+  border: 2px solid #0d6efd; /* border biru */
+  min-width: 140px; /* biar lebih lebar */
+  padding: 4px 10px;
+  font-weight: 500;
+  transition: all 0.3s ease; /* animasi halus */
+}
+
+.custom-btn:hover {
+  background-color: transparent; /* transparan saat hover */
+  color: #0d6efd; /* teks jadi biru */
+  border: 2px solid #0d6efd; /* tetap ada border biru */
+}
+
+.hero-section {
+  background: url("https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=2070&auto=format&fit=crop")
+    no-repeat center center;
+  min-height: 100vh;
+  background-size: cover;
+  color: white;
+  padding: 150px 0;
+  position: relative;
+}
+
+.hero-section .container marquee {
+  margin-left: 100px;
+  margin-right: 100px;
+}
+
+.hero-section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.6);
+}
+.hero-section .container {
+  position: relative;
+  z-index: 1;
+}
+section {
+  padding: 80px 0;
+}
+.section-title {
+  text-align: center;
+  margin-bottom: 50px;
+}
+.section-title h2 {
+  font-weight: 700;
+  text-transform: uppercase;
+}
+.card {
+  border: none;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+.team-member img {
+  max-width: 150px;
+}
+.portfolio-item img {
+  transition: transform 0.3s;
+}
+.portfolio-item:hover img {
+  transform: scale(1.05);
+}
+.footer {
+  background-color: #343a40;
+  color: white;
+  padding: 40px 0;
+}
+
+/* logo wa */
+.whatsapp-float {
+  position: fixed;
+  width: 60px;
+  height: 60px;
+  bottom: 20px;
+  right: 20px;
+  background-color: #25d366;
+  color: #fff;
+  border-radius: 50%;
+  text-align: center;
+  font-size: 30px;
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+  z-index: 1000;
+}
+
+.whatsapp-float img {
+  width: 35px;
+  margin-top: 12px;
+}
+
+.whatsapp-float:hover {
+  transform: scale(1.1);
+  transition: 0.3s;
+}
